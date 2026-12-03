@@ -1,10 +1,10 @@
 {
- "generated": 1796200707,
+ "generated": 1796294334,
  "window_days": 30,
- "days_of_data": 10,
- "probes": 25,
+ "days_of_data": 11,
+ "probes": 26,
  "uptime_pct": 100.0,
- "api_health_p50_ms": 261,
+ "api_health_p50_ms": 264,
  "api_health_p95_ms": 351,
  "daily": {
   "2026-11-23": 100.0,
@@ -16,7 +16,8 @@
   "2026-11-29": 100.0,
   "2026-11-30": 100.0,
   "2026-12-01": 100.0,
-  "2026-12-02": 100.0
+  "2026-12-02": 100.0,
+  "2026-12-03": 100.0
  },
  "incidents": [],
  "method": "external probe every 5 min from GitHub Actions; up = health+site+verify all pass (one retry); incident = 2+ consecutive failed probes"
