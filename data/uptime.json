@@ -1,8 +1,8 @@
 {
- "generated": 1797502636,
+ "generated": 1797525675,
  "window_days": 30,
  "days_of_data": 25,
- "probes": 56,
+ "probes": 57,
  "uptime_pct": 100.0,
  "api_health_p50_ms": 267,
  "api_health_p95_ms": 409,
