@@ -1,11 +1,11 @@
 {
- "generated": 1797873439,
+ "generated": 1797896350,
  "window_days": 30,
  "days_of_data": 29,
- "probes": 78,
+ "probes": 79,
  "uptime_pct": 100.0,
  "api_health_p50_ms": 264,
- "api_health_p95_ms": 401,
+ "api_health_p95_ms": 409,
  "daily": {
   "2026-11-23": 100.0,
   "2026-11-24": 100.0,
